@@ -36,6 +36,7 @@ Open [`index.html`](index.html) in your browser for a hub linking to everything 
 | [DinoMan](DinoMan/index.html) | Pac-Man, but every creature is a dinosaur. Chomp eggs, dodge raptors, and turn the tables with power eggs. |
 | [DinoWordle](DinoWordle/index.html) | Wordle with a prehistoric twist — guess the 5-letter dino-world word in 6 tries. |
 | [DinoWine](DinoWine/index.html) | Chrome-dino-style runner where you balance a wine glass and jump cacti. A desktop [Java program](#dinowine-desktop-game) — runs standalone, outside the browser. |
+| [DinoFly](DinoFly/index.html) | Flappy Bird, but it's a pterodactyl. Flap between the fossil pillars without clipping a wing. |
 
 ### DinoHat server
 
@@ -47,7 +48,7 @@ javac DinoHat.java
 java DinoHat
 ```
 
-DinoMemory, DinoSnake, DinoMan, and DinoWordle are fully static and can be opened directly as files — no server needed.
+DinoMemory, DinoSnake, DinoMan, DinoWordle, and DinoFly are fully static and can be opened directly as files — no server needed.
 
 ### DinoWine (desktop game)
 

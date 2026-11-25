@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinoFly</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+    <section class="hero card">
+        <p class="eyebrow">DinoFly</p>
+        <h1>Flappy Bird, but it's a pterodactyl.</h1>
+        <p>Flap between the fossil pillars without clipping a wing or hitting the ground. One tap at a time — how far can you glide?</p>
+    </section>
+
+    <section class="card stack">
+        <div class="row stats-row">
+            <div class="stat">
+                <p class="eyebrow">Score</p>
+                <p id="score" class="stat-value">0</p>
+            </div>
+            <div class="stat">
+                <p class="eyebrow">Best</p>
+                <p id="best" class="stat-value">0</p>
+            </div>
+            <button id="restart-button" class="secondary">Restart</button>
+        </div>
+
+        <p id="status-message" class="status">Tap, click, or press SPACE to start flapping!</p>
+
+        <div class="board-wrap">
+            <canvas id="game-canvas" width="360" height="560" aria-label="DinoFly game board"></canvas>
+        </div>
+
+        <p class="muted">SPACE, click, or tap to flap. On touch devices, just tap the board.</p>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
