@@ -38,6 +38,7 @@ Open [`index.html`](index.html) in your browser for a hub linking to everything 
 | [DinoWine](DinoWine/index.html) | Chrome-dino-style runner where you balance a wine glass and jump cacti. A desktop [Java program](#dinowine-desktop-game) — runs standalone, outside the browser. |
 | [DinoFly](DinoFly/index.html) | Flappy Bird, but it's a pterodactyl. Flap between the fossil pillars without clipping a wing. |
 | [DinoZuck](DinoZuck/index.html) | Silly trivia: is Mark Zuckerberg secretly a dinosaur? 5 random questions per round, drawn from a pool of 30 mixing real facts with wild reptile theories. |
+| [DinoWhack](DinoWhack/index.html) | Whack-a-mole with raptors. Whack the rexes for points, but leave the friendly baby dinos alone or you'll lose points. |
 
 ### DinoHat server
 
@@ -49,7 +50,7 @@ javac DinoHat.java
 java DinoHat
 ```
 
-DinoMemory, DinoSnake, DinoMan, DinoWordle, DinoFly, and DinoZuck are fully static and can be opened directly as files — no server needed.
+DinoMemory, DinoSnake, DinoMan, DinoWordle, DinoFly, DinoZuck, and DinoWhack are fully static and can be opened directly as files — no server needed.
 
 ### DinoWine (desktop game)
 
