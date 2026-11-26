@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinoZuck</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+    <section class="hero card">
+        <p class="eyebrow">DinoZuck</p>
+        <h1>Is Mark Zuckerberg secretly a dinosaur?</h1>
+        <p>A silly trivia quiz mixing real facts with wild "proof he's a reptile" theories. 5 random questions pulled from a pool of 30 — can you spot the truth from the tin-foil?</p>
+    </section>
+
+    <section class="card stack">
+        <p id="progress" class="eyebrow">Question 1 of 5</p>
+
+        <p id="question-text" class="question"></p>
+
+        <div id="choices" class="choices"></div>
+
+        <p id="status" class="status hidden"></p>
+
+        <div class="row action-row">
+            <button id="next-button" class="hidden">Next question</button>
+            <button id="restart-button" class="secondary hidden">Play again</button>
+        </div>
+
+        <div class="row stats-row">
+            <div class="stat">
+                <p class="eyebrow">Score</p>
+                <p id="stat-score" class="stat-value">0</p>
+            </div>
+            <div class="stat">
+                <p class="eyebrow">Best</p>
+                <p id="stat-best" class="stat-value">0</p>
+            </div>
+            <div class="stat">
+                <p class="eyebrow">Played</p>
+                <p id="stat-played" class="stat-value">0</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
