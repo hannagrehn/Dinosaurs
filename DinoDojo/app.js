@@ -65,7 +65,8 @@ const state = {
     aiBlockUntilMs: 0,
     rafHandle: null,
     lastTime: null,
-    pendingAction: null
+    pendingAction: null,
+    fightBannerTimeout: null
 };
 
 function getOpponent(level) {
@@ -128,8 +129,6 @@ function startRound() {
     state.aiBlockUntilMs = 0;
     state.mode = "FIGHTING";
 
-    statusEl.classList.add("hidden");
-    statusEl.classList.remove("win", "lose");
     nextButton.classList.add("hidden");
     restartButton.classList.add("hidden");
 
@@ -137,7 +136,24 @@ function startRound() {
     progressEl.textContent = `Level ${state.level} vs ${state.cpuName} · Round ${roundNumber} of 3`;
 
     updateHealthBars();
+    showFightBanner();
     startLoop();
+}
+
+function showFightBanner() {
+    if (state.fightBannerTimeout) {
+        clearTimeout(state.fightBannerTimeout);
+    }
+    statusEl.classList.remove("hidden", "win", "lose");
+    statusEl.classList.add("fight");
+    statusEl.textContent = "Fight!";
+    state.fightBannerTimeout = setTimeout(() => {
+        state.fightBannerTimeout = null;
+        if (statusEl.classList.contains("fight")) {
+            statusEl.classList.add("hidden");
+            statusEl.classList.remove("fight");
+        }
+    }, 900);
 }
 
 function updateHealthBars() {
@@ -404,6 +420,12 @@ function onRoundEnd(winnerKey) {
     stopLoop();
     state.mode = "PAUSED";
     state.roundWins[winnerKey] += 1;
+
+    if (state.fightBannerTimeout) {
+        clearTimeout(state.fightBannerTimeout);
+        state.fightBannerTimeout = null;
+    }
+    statusEl.classList.remove("fight");
 
     if (state.roundWins[winnerKey] >= ROUNDS_TO_WIN) {
         onMatchEnd(winnerKey);
