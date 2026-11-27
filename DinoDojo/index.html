@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DinoDojo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+    <section class="hero card">
+        <p class="eyebrow">DinoDojo</p>
+        <h1>Duel your way up the dojo ladder.</h1>
+        <p>Best-of-3 karate duels against a rotating lineup of dino opponents. Win a match and the next one hits back faster and harder.</p>
+    </section>
+
+    <section class="card stack">
+        <p id="progress" class="eyebrow">Level 1 vs Raptor Rookie · Round 1 of 3</p>
+
+        <div class="health-rows">
+            <div class="health-row">
+                <span class="fighter-label you">YOU</span>
+                <div class="health-track"><div id="player-health" class="health-fill player-fill"></div></div>
+            </div>
+            <div class="health-row">
+                <span id="cpu-label" class="fighter-label cpu">RAPTOR ROOKIE</span>
+                <div class="health-track"><div id="cpu-health" class="health-fill cpu-fill"></div></div>
+            </div>
+        </div>
+
+        <canvas id="game-canvas" width="600" height="300"></canvas>
+
+        <p id="status" class="status hidden"></p>
+
+        <div class="row action-row">
+            <button id="next-button" class="hidden">Next round</button>
+            <button id="restart-button" class="secondary hidden">Restart ladder</button>
+        </div>
+
+        <div class="row stats-row">
+            <div class="stat">
+                <p class="eyebrow">Level</p>
+                <p id="stat-level" class="stat-value">1</p>
+            </div>
+            <div class="stat">
+                <p class="eyebrow">Best</p>
+                <p id="stat-best" class="stat-value">0</p>
+            </div>
+        </div>
+
+        <p class="muted">← → move · ↑ jump (dodges attacks) · Z punch · X kick · hold ↓ block</p>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
